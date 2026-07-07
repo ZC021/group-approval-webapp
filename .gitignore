@@ -1,0 +1,12 @@
+config/entra_client_secret
+config/entra.env
+config/*.env
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.log
+__pycache__/
+*.pyc
+.venv/
